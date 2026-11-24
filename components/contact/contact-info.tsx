@@ -40,9 +40,16 @@ export function ContactInfo() {
     {
       icon: Phone,
       label: t('phoneLabel'),
-      value: '+40 745 466 720',
-      href: 'tel:+40745466720',
+      value: '+40 744 201 694',
+      href: 'tel:+40744201694',
       track: () => trackPhoneClick('contact_page', 'contact'),
+    },
+    {
+      icon: Phone,
+      label: t('phoneLabel'),
+      value: '+40 745 466 720 (Av. Camelia Stan)',
+      href: 'tel:+40745466720',
+      track: () => trackPhoneClick('contact_page', 'contact_camelia'),
     },
     {
       icon: Mail,

@@ -7,7 +7,7 @@ import { pushEvent } from '@/lib/analytics';
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 
-const PHONE_NUMBER = '40745466720'; // Without leading +
+const PHONE_NUMBER = '40744201694'; // Without leading +
 const WHATSAPP_URL = `https://wa.me/${PHONE_NUMBER}`;
 
 // How long after mount to show the button (prevents layout shift clash)

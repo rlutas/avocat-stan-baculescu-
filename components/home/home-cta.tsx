@@ -16,8 +16,8 @@ export function HomeCta() {
       buttonText={t('button')}
       buttonTextShort="Consultație"
       buttonHref="/contact"
-      phoneText="+40 745 466 720"
-      phoneHref="tel:+40745466720"
+      phoneText="+40 744 201 694"
+      phoneHref="tel:+40744201694"
       callLabel={t('callLabel')}
       callLabelShort="Sună"
       availableText={t('available')}

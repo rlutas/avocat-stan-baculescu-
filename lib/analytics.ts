@@ -43,7 +43,7 @@ export function trackFormSubmission(params: {
 }
 
 export function trackPhoneClick(clickLocation: string, pageType: string) {
-  pushEvent('phone_click', { click_location: clickLocation, phone_number: '+40745466720', page_type: pageType });
+  pushEvent('phone_click', { click_location: clickLocation, phone_number: '+40744201694', page_type: pageType });
 }
 
 export function trackEmailClick(clickLocation: string) {

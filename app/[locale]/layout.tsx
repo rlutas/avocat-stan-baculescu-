@@ -111,6 +111,12 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
+// Prerender every locale at build time so pages are served from the CDN
+// instead of being rendered on each request.
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = await params;
 

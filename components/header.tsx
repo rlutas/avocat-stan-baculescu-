@@ -415,7 +415,7 @@ export function Header() {
                       className="w-full h-12 bg-gold font-semibold text-navy text-base hover:bg-gold-light shadow-[var(--shadow-gold)] hover:shadow-[var(--shadow-gold-lg)] transition-all duration-300"
                     >
                       <Link
-                        href="tel:+40745466720"
+                        href="tel:+40744201694"
                         onClick={() => { trackPhoneClick('header', 'unknown'); setIsMobileMenuOpen(false); }}
                         className="flex items-center justify-center gap-2"
                       >

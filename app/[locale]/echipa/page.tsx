@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { setRequestLocale } from 'next-intl/server';
 import { TeamHero, TeamGrid, TeamCta } from '@/components/team';
 import { BreadcrumbSchema } from '@/components/seo';
@@ -89,6 +90,29 @@ export default async function TeamPage({ params }: Props) {
       />
       <main>
         <TeamHero />
+        <section className="bg-white px-4 pt-12 sm:px-6 lg:px-8">
+          <p className="mx-auto max-w-3xl text-center text-base leading-relaxed text-gray-700">
+            {locale === 'ro' ? (
+              <>
+                Avocații societății lucrează împreună din sediul de pe Str. Decebal nr. 4. Pentru
+                domeniile de practică și modul în care vă putem ajuta, vedeți pagina{' '}
+                <Link href="/ro" className="font-medium text-navy underline decoration-gold/50 underline-offset-4 hover:text-gold">
+                  Stan-Baculescu, avocați în Satu Mare
+                </Link>
+                .
+              </>
+            ) : (
+              <>
+                Our lawyers work together from our office at 4 Decebal Street. For our practice areas
+                and how we can help, see{' '}
+                <Link href="/en" className="font-medium text-navy underline decoration-gold/50 underline-offset-4 hover:text-gold">
+                  Stan-Baculescu, lawyers in Satu Mare
+                </Link>
+                .
+              </>
+            )}
+          </p>
+        </section>
         <TeamGrid />
         <TeamCta />
       </main>

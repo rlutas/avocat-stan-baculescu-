@@ -249,7 +249,7 @@ export function Hero() {
                 </Button>
               </GlowWrapper>
               <a
-                href="tel:+40745466720"
+                href="tel:+40744201694"
                 onClick={() => trackPhoneClick('hero', 'home')}
                 className="group relative flex h-12 flex-1 items-center justify-center overflow-hidden rounded-full bg-white/5 ring-1 ring-white/20 transition-all duration-300 hover:bg-white/15 hover:ring-gold/40 hover:shadow-lg hover:shadow-gold/20 hover:-translate-y-0.5 active:scale-[0.98] active:translate-y-0 sm:h-14 sm:flex-none sm:justify-start"
               >
@@ -264,7 +264,7 @@ export function Hero() {
                 {/* Desktop: label + number */}
                 <div className="hidden sm:block sm:px-5 sm:text-left">
                   <p className="text-xs text-white/50 transition-colors duration-300 group-hover:text-white/70 whitespace-nowrap">{t('callNow')}</p>
-                  <p className="text-sm font-semibold text-white whitespace-nowrap">+40 745 466 720</p>
+                  <p className="text-sm font-semibold text-white whitespace-nowrap">+40 744 201 694</p>
                 </div>
               </a>
             </div>

@@ -20,11 +20,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title =
     locale === 'ro'
-      ? 'Avocat Satu Mare - Servicii Juridice | Stan-Baculescu - Societate Civilă de Avocați'
+      ? 'Avocat Satu Mare | Stan-Baculescu, Societate de Avocați'
       : 'Lawyer Satu Mare - Legal Services | Stan-Baculescu Law Firm';
   const description =
     locale === 'ro'
-      ? 'Societate civila de avocati cu experienta de 20 de ani in Satu Mare. Servicii juridice profesionale: malpraxis medical, drept civil, penal si familiei.'
+      ? 'Societate civilă de avocați din Satu Mare, cu peste 20 de ani de experiență. Drept civil, penal, al familiei, malpraxis medical. Str. Decebal nr. 4.'
       : 'Law firm with nearly 20 years of experience in Satu Mare, Romania. Professional legal services: medical malpractice, civil, criminal and family law.';
 
   return {

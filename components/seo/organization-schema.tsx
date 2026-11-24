@@ -4,7 +4,8 @@ const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': `${BASE_URL}/#organization`,
-  name: 'STAN-BACULESCU-SOCIETATE CIVILA DE AVOCATI',
+  name: 'Avocați Stan-Baculescu (Societate civilă)',
+  legalName: 'STAN-BACULESCU-SOCIETATE CIVILA DE AVOCATI',
   alternateName: 'Stan-Baculescu Law Firm',
   url: BASE_URL,
   logo: {
@@ -15,7 +16,7 @@ const organizationSchema = {
   },
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+40-745-466-720',
+    telephone: '+40-744-201-694',
     contactType: 'customer service',
     availableLanguage: ['Romanian', 'English'],
     areaServed: 'RO',
@@ -31,10 +32,11 @@ const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LegalService',
   '@id': `${BASE_URL}/#localbusiness`,
-  name: 'STAN-BACULESCU-SOCIETATE CIVILA DE AVOCATI',
+  name: 'Avocați Stan-Baculescu (Societate civilă)',
   image: `${BASE_URL}/images/logo.webp`,
-  url: BASE_URL,
-  telephone: '+40-745-466-720',
+  url: `${BASE_URL}/ro`,
+  hasMap: 'https://maps.google.com/?cid=14298748061905430097',
+  telephone: '+40-744-201-694',
   email: 'office@stanbaculescu.ro',
   priceRange: '$$',
   address: {
@@ -42,13 +44,13 @@ const localBusinessSchema = {
     streetAddress: 'Str. Decebal Nr. 4, Et. 1',
     addressLocality: 'Satu Mare',
     addressRegion: 'Satu Mare',
-    postalCode: '440014',
+    postalCode: '440006',
     addressCountry: 'RO',
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 47.7923,
-    longitude: 22.8856,
+    latitude: 47.7911244,
+    longitude: 22.8744231,
   },
   openingHoursSpecification: [
     {

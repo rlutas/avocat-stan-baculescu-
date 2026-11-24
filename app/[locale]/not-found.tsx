@@ -181,9 +181,9 @@ export default function NotFound() {
             office@stanbaculescu.ro
           </a>
           <span className="hidden sm:inline">|</span>
-          <a href="tel:+40745466720" className="flex items-center gap-2 hover:text-gold transition-colors">
+          <a href="tel:+40744201694" className="flex items-center gap-2 hover:text-gold transition-colors">
             <Phone className="w-4 h-4" />
-            +40 745 466 720
+            +40 744 201 694
           </a>
         </div>
       </div>

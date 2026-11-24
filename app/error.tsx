@@ -235,11 +235,11 @@ export default function Error({
             office@stanbaculescu.ro
           </a>
           <a
-            href="tel:+40745466720"
+            href="tel:+40744201694"
             className="inline-flex items-center gap-2 hover:text-gold transition-colors duration-300"
           >
             <Phone className="w-4 h-4" />
-            +40 745 466 720
+            +40 744 201 694
           </a>
         </div>
       </div>

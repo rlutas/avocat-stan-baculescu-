@@ -163,11 +163,11 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 flex-shrink-0 text-gold" />
                 <a
-                  href="tel:+40745466720"
+                  href="tel:+40744201694"
                   onClick={() => trackPhoneClick('footer', 'unknown')}
                   className="text-sm text-white/70 transition-colors hover:text-gold"
                 >
-                  +40 745 466 720
+                  +40 744 201 694
                 </a>
               </li>
               <li className="flex items-center gap-3">

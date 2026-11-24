@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import { User } from 'lucide-react';
 
 type AuthorBioProps = {
@@ -72,6 +73,12 @@ export function AuthorBio({ name, image }: AuthorBioProps) {
           {data.role}
         </p>
         <p className="text-sm leading-relaxed text-gray-700">{data.bio}</p>
+        <Link
+          href="/ro"
+          className="mt-2 inline-block text-sm font-medium text-navy underline decoration-gold/50 underline-offset-4 hover:text-gold"
+        >
+          Avocați în Satu Mare: Stan-Baculescu
+        </Link>
       </div>
     </div>
   );

@@ -11,10 +11,10 @@ const AUDIENCE_ID = 'd6085ddf-9f37-480d-b1e5-db5e43c36cf1';
 const FIRM = {
   name: 'Stan-Baculescu',
   fullName: 'Stan-Baculescu - Societate Civila de Avocati',
-  phone: '+40 745 466 720',
-  phoneTel: '+40745466720',
+  phone: '+40 744 201 694',
+  phoneTel: '+40744201694',
   email: 'office@stanbaculescu.ro',
-  address: 'Str. Decebal Nr. 4, Et. 1, Satu Mare 440014',
+  address: 'Str. Decebal Nr. 4, Et. 1, Satu Mare 440006',
   hours: 'Non stop',
   facebook: 'https://www.facebook.com/avocati.stanbaculescu',
   instagram: 'https://www.instagram.com/avocati_stanbaculescu',
