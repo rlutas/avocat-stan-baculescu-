@@ -17,7 +17,7 @@ Toate obligatiile contractuale din **Articolul 1A (Dezvoltare Website)** au fost
 ### Ultima actualizare: 10 august 2026
 
 - Publicat **articol nou de blog** semnat de av. Camelia Stan — *"Cumperi un apartament de la dezvoltator? Iata etapele pe care trebuie sa le cunosti"* (Legea nr. 207/2025 — "Legea Nordis": rezervare, promisiune de vanzare-cumparare, contract de vanzare). Bilingv RO + EN, categorie noua **Drept Civil / Civil Law**, imagine featured dedicata (WebP 1680x720, 52 KB), mapare hreflang RO<->EN. Textul redactat de client a fost pastrat integral; a fost reconstruita o singura fraza deteriorata la copiere (penalitati / conditii de reziliere / modalitate de plata) — de confirmat cu autoarea. **Dedus 1 articol** din cele 12 contractate (Art. 1B.1)
-- Total blog: **6 articole RO + 6 EN = 12** (15.10.2026: articol nou „Parti sociale la partaj”, Camelia Stan). Raman **6 articole** de livrat pana in martie 2027
+- Total blog: **7 articole RO + 7 EN = 14** (15.10.2026: articol nou „Parti sociale la partaj”, Camelia Stan; 10.12.2026: articol nou „O a doua sansa” — decizia Curtii de Apel Oradea, Vlad Baculescu). Raman **5 articole** de livrat pana in martie 2027
 - Remediata o eroare latenta in randarea articolelor (`components/blog/blog-article.tsx`) — componentele MDX (Callout, Puncte Cheie, Citatie legala) erau definite dar nu erau transmise catre continut, iar orice articol care le folosea returna eroare 500. Problema nu se manifestase pana acum pentru ca niciun articol existent nu folosea aceste componente
 
 ### Actualizare anterioara: 19 mai 2026
@@ -52,7 +52,7 @@ Toate obligatiile contractuale din **Articolul 1A (Dezvoltare Website)** au fost
 | 2 | Pagina Despre Noi | ✅ Livrat | Prezentare firma, valori, galerie foto, testimoniale |
 | 3 | Pagina Echipa + 6 pagini individuale | ✅ Livrat | 2 fondatori + 3 colaboratori + 1 relatii clienti, profile detaliate |
 | 4 | Pagina Servicii + 8 pagini individuale | ✅ Livrat | 8 contractate + **5 EXTRA** = 13 total (vezi Sect. 3) |
-| 5 | Pagina Blog | ✅ Livrat | 6 articole RO + 6 EN = 12 total, MDX CMS, cuprins, progress bar, articole recomandate |
+| 5 | Pagina Blog | ✅ Livrat | 7 articole RO + 7 EN = 14 total, MDX CMS, cuprins, progress bar, articole recomandate |
 | 6 | Pagina Contact | ✅ Livrat | Formular complex + Google Maps + date contact |
 
 ### 2.2 Functionalitati Tehnice
